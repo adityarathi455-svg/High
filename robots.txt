@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adityarathi455-svg.github.io/High/sitemap.xml
